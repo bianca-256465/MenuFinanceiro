@@ -183,4 +183,9 @@ body{
     #minhas-mov section {
         margin-bottom: 2em;
     }
+
+    .botao-acao {
+        font-size: 0.7em;
+        padding: 4px 6px;
+    }
 }
