@@ -152,7 +152,7 @@ body{
 
 @media (max-width: 768px){
     #container{
-        margin: 3%;
+        padding: 4%;
     }
 
     #minhas-mov {
