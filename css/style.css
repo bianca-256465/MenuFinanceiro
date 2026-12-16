@@ -1,0 +1,148 @@
+/* CONFIGURAÇÕES DO BODY */
+
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #fffdfd;
+}
+
+/* ------------------------------------------------------------------------------------------*/
+
+/* CONFIGURAÇÕES CONTAINER PRINCIPAL */
+
+#container{
+    background-color: #390719;
+}
+
+/* ------------------------------------------------------------------------------------------*/
+
+/* CONFIGURAÇÕES CABEÇALHO */
+
+.titulo{
+    background-color: #be275c;
+    height: 8em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.titulo>h5{
+    color: rgb(255, 255, 255);
+    font-weight:500;
+    
+}
+
+.titulo>p{
+    color: white;
+}
+
+/* ------------------------------------------------------------------------------------------*/
+
+/* CONFIGURAÇÃO RECEITAS DESPESAS SALDO*/
+
+.aplicacoes{
+    font-weight: bold;
+    margin-left: 3%;
+    font-size: 1.6em;
+    margin-bottom: 1vw;
+}
+
+.receitas{
+    border: 2px solid green;
+    border-radius: 12px;
+    padding: 0.3em;
+    background-color: rgb(211, 245, 211);
+}
+
+.despesas{
+    border: 2px solid #a22913;
+    border-radius: 12px;
+    padding: 0.3em;
+    background-color: rgb(243, 206, 206);
+}
+
+.saldo{
+    border: 2px solid #585858;
+    border-radius: 12px;
+    padding: 0.3em;
+    background-color: #d2d2d2;
+}
+
+/* ------------------------------------------------------------------------------------------*/
+
+/* ENTRADA DE DADOS */
+
+#minhas-mov{
+    font-weight: bold;
+    padding: 2vw;
+    margin-top: 1em;
+    border-radius: 10px;
+    margin: 3em;
+    background-color: #be275c;
+        
+}
+
+
+.add-mov>h6{
+    color: #f4eaed;
+    font-weight: 400;
+}
+
+/* ------------------------------------------------------------------------------------------*/
+
+.botao{
+    margin-top: 1em;
+    background-color: #950e39;
+    color: white;
+    height: 35px;
+    font-weight: bold;
+    border: 1px solid #c3cbda;
+    border-radius: 10px
+}
+
+/* MOVIMENTAÇÕES */
+
+#formulario>input{
+    background-color: #fbf3f3;
+}
+
+/* ------------------------------------------------------------------------------------------*/
+
+/* Tabela */
+
+.legendas>th{
+    background-color: #8f1334;
+    color: white;
+    font-size: 1.2em;
+}
+
+/* ------------------------------------------------------------------------------------------*/
+
+.resumo-mensal{
+    padding-left: 2vw;
+    margin-top: 35px;
+}
+
+
+.titulo-mes{
+    font-size: 2em;
+    margin-top: 2em;
+    color: #FAF0E6;
+    font-weight: 700;
+    margin-bottom: 1em;
+    padding-left: 2vw;
+    font-family: Sans-serif;
+}
+
+.mes{
+    background-color: #be275c;
+    padding: 20px;
+    border: 4px solid #ffeef7;
+    border-radius: 10px;
+}
+
+.mes>h6{
+    font-size: 1.4em;
+    margin-top: 1.2em;
+}
