@@ -179,7 +179,6 @@ body{
     }
 
     .resumo-mensal {
-        flex-wrap: wrap;
         padding: 1em;
 
     }
@@ -191,7 +190,7 @@ body{
     .botao-acao {
         font-size: 0.7em;
         padding: 4px 6px;
-        margin: 4px;
+
     }
 
     .titulo-mes{
