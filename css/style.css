@@ -151,6 +151,10 @@ body{
 
 
 @media (max-width: 768px){
+    #container{
+        margin: 3%;
+    }
+
     #minhas-mov {
         width: auto;
         margin: 1em 0;
@@ -177,7 +181,7 @@ body{
     .resumo-mensal {
         flex-wrap: wrap;
         padding: 1em;
-        gap: 10px;
+
     }
 
     #minhas-mov section {
@@ -187,5 +191,10 @@ body{
     .botao-acao {
         font-size: 0.7em;
         padding: 4px 6px;
+    }
+
+    .titulo-mes{
+        padding: 2%;
+        font-size: 30px;
     }
 }
