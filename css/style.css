@@ -171,7 +171,6 @@ body{
     }
 
     .mes {
-        width: 100%;
         box-sizing: border-box;
     }
 
@@ -179,5 +178,9 @@ body{
         flex-wrap: wrap;
         padding: 1em;
         gap: 10px;
+    }
+
+    #minhas-mov section {
+        margin-bottom: 2em;
     }
 }
