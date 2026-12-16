@@ -22,7 +22,7 @@ body{
 
 .titulo{
     background-color: #be275c;
-    height: 8em;
+    height: 5em;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -46,8 +46,8 @@ body{
 .aplicacoes{
     font-weight: bold;
     margin-left: 3%;
-    font-size: 1.6em;
-    margin-bottom: 1vw;
+    font-size: 1.3em;
+    margin-bottom: 3vw;
 }
 
 .receitas{
@@ -77,10 +77,10 @@ body{
 
 #minhas-mov{
     font-weight: bold;
-    padding: 2vw;
+    padding: 1vw;
     margin-top: 1em;
     border-radius: 10px;
-    margin: 3em;
+    margin: 4em 7em;
     background-color: #be275c;
         
 }
@@ -88,7 +88,9 @@ body{
 
 .add-mov>h6{
     color: #f4eaed;
-    font-weight: 400;
+    font-weight: 600;
+    font-size: 2em;
+   
 }
 
 /* ------------------------------------------------------------------------------------------*/
@@ -123,13 +125,12 @@ body{
 
 .resumo-mensal{
     padding-left: 2vw;
-    margin-top: 35px;
+    margin-top: em;
 }
 
 
 .titulo-mes{
     font-size: 2em;
-    margin-top: 2em;
     color: #FAF0E6;
     font-weight: 700;
     margin-bottom: 1em;
@@ -139,12 +140,44 @@ body{
 
 .mes{
     background-color: #be275c;
-    padding: 20px;
+    padding: 5px;
     border: 4px solid #ffeef7;
     border-radius: 10px;
 }
 
 .mes>h6{
-    font-size: 1.4em;
-    margin-top: 1.2em;
+    font-size: 1.2em;
+}
+
+
+@media (max-width: 768px){
+    #minhas-mov {
+        width: auto;
+        margin: 1em 0;
+        padding: 1em;
+        box-sizing: border-box;
+    }
+    .financeiro {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .resumo {
+        flex: 1 1 130px;
+        min-width: 0;
+    }
+
+    #formulario {
+    width: 100% !important;
+    }
+
+    .mes {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .resumo-mensal {
+        flex-wrap: wrap;
+        padding: 1em;
+        gap: 10px;
+    }
 }
