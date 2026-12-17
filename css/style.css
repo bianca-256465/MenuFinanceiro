@@ -157,12 +157,10 @@ body{
          height: 2.4em;
     }
 
-    .financeiro{
+    .aplicacoes{
         font-size: 0.8em;
         display: flex;
         flex-direction: row;
-        flex-wrap: nowrap;
-        gap: 0.5px;
     }
 
     #minhas-mov {
