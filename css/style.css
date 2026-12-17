@@ -156,27 +156,21 @@ body{
     .titulo{
          height: 2em;
     }
-    
-    .aplicacoes{
+
+    .financeiro{
         font-size: 0.8em;
         display: flex;
         flex-direction: row;
         flex-wrap: nowrap;
         gap: 0.5px;
     }
+
     #minhas-mov {
         width: auto;
         margin: 1em 0;
         padding: 1em;
         box-sizing: border-box;
-    }
-    .financeiro {
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-    .resumo {
-        flex: 1 1 130px;
-        min-width: 0;
+
     }
 
     #formulario {
