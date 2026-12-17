@@ -126,6 +126,8 @@ body{
 .resumo-mensal{
     padding-left: 2vw;
     padding-bottom: 2em;
+    display: flex;
+    flex-direction: row;
 }
 
 
@@ -180,8 +182,7 @@ body{
     }
 
     .resumo-mensal {
-        flex-wrap: wrap;
-        padding: 1em;
+        padding: 0.8em;
 
     }
 
@@ -197,7 +198,7 @@ body{
 
     .titulo-mes{
         padding: 2%;
-        font-size: 30px;
+        font-size: 22px;
     }
 
     .add-mov>h6{
