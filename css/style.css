@@ -157,13 +157,16 @@ body{
          height: 2.4em;
     }
 
-    .aplicacoes{
-        font-size: 0.8em;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
+    .financeiro {
+        flex-wrap: nowrap;
+        gap: 8px !important;
     }
 
+    .resumo {
+        flex: 1;
+        min-width: 0;
+    }
+}
     #minhas-mov {
         width: auto;
         margin: 1em 0;
