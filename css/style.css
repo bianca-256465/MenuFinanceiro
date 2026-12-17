@@ -154,19 +154,15 @@ body{
     /* CONFIGURAÇÕES CABEÇALHO */
 
     .titulo{
-         height: 2.4em;
+         height: 3;
     }
 
-    .financeiro {
-        flex-wrap: nowrap;
-        gap: 8px !important;
+    .aplicacoes{
+        font-size: 0.8em;
+        display: flex;
+        flex-direction: row;
     }
 
-    .resumo {
-        flex: 1;
-        min-width: 0;
-    }
-}
     #minhas-mov {
         width: auto;
         margin: 1em 0;
@@ -202,5 +198,12 @@ body{
     .titulo-mes{
         padding: 2%;
         font-size: 30px;
+    }
+
+    .add-mov>h6{
+        color: #f4eaed;
+        font-weight: 600;
+        font-size: 1em;
+    
     }
 }
