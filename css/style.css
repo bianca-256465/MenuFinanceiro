@@ -125,7 +125,7 @@ body{
 
 .resumo-mensal{
     padding-left: 2vw;
-    margin-top: em;
+    padding-bottom: 2em;
 }
 
 
@@ -151,10 +151,19 @@ body{
 
 
 @media (max-width: 768px){
-    #container{
-        padding: 4%;
-    }
+    /* CONFIGURAÇÕES CABEÇALHO */
 
+    .titulo{
+         height: 2em;
+    }
+    
+    .aplicacoes{
+        font-size: 0.8em;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 0.5px;
+    }
     #minhas-mov {
         width: auto;
         margin: 1em 0;
@@ -179,6 +188,7 @@ body{
     }
 
     .resumo-mensal {
+        flex-wrap: wrap;
         padding: 1em;
 
     }
@@ -195,6 +205,6 @@ body{
 
     .titulo-mes{
         padding: 2%;
-        font-size: 20px;
+        font-size: 30px;
     }
 }
